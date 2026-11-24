@@ -4,6 +4,7 @@
 
 ## Key pages
 - [This week in San Francisco](https://www.thesfdispatch.com/this-week/): the dated items for the current week, updated every Thursday
+- [San Francisco news](https://www.thesfdispatch.com/news/): every story, newest first
 - [Standards](https://www.thesfdispatch.com/standards/): publisher, sources, sponsors, corrections
 - [Subscribe](https://www.thesfdispatch.com/): free, one email a week
 
@@ -26,3 +27,9 @@
 - [Excelsior, Portola & Visitacion Valley](https://www.thesfdispatch.com/excelsior-visitacion-valley/): Mission Street, San Bruno Avenue and Leland Avenue around John McLaren Park, with the Excelsior, Portola and Visitacion Valley branch libraries and Crocker Amazon Playground on Geneva Avenue.
 - [Ingleside & Lake Merced](https://www.thesfdispatch.com/ingleside-lake-merced/): Ocean Avenue from the Balboa Park BART station west to Lake Merced, with the K Ingleside line and the Ingleside, Ocean View and Merced branch libraries.
 - [West Portal, Twin Peaks & Glen Park](https://www.thesfdispatch.com/west-portal-glen-park/): West Portal Avenue and its Muni station, the Twin Peaks summit, Mount Davidson, and Glen Canyon Park near the Glen Park BART station, with the West Portal and Glen Park branch libraries.
+
+## Latest
+- [The 38R Geary Rapid will come every 4 minutes at rush hour, starting January 30](https://www.thesfdispatch.com/news/2026-11-19-the-38r-geary-rapid-will-come-every-4-minutes-at-rush-hour-starting-ja/) (2026-11-19)
+- [A $100 million gift is lined up for San Francisco parks, $39 million of it for five named projects](https://www.thesfdispatch.com/news/2026-11-19-a-100-million-gift-is-lined-up-for-san-francisco-parks-39-million-of-i/) (2026-11-19)
+- [The Powell Street BART entrance on the south side of Market at 4th Street is closed until December 18](https://www.thesfdispatch.com/news/2026-11-19-the-powell-street-bart-entrance-on-the-south-side-of-market-at-4th-str/) (2026-11-19)
+- [the drain on your corner](https://www.thesfdispatch.com/news/2026-11-19-the-drain-on-your-corner/) (2026-11-19)
